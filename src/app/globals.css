@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: #090909;
+  --color-surface: #151515;
+  --color-surface-elevated: #1c1c1e;
+  --color-accent: #ff6b24;
+  --color-accent-hover: #ff7e42;
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #a1a1aa;
+  --font-display: var(--font-barlow-condensed), "Arial Narrow", Impact, sans-serif;
+  --font-sans: var(--font-plus-jakarta), system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  color-scheme: dark;
+  --background: #090909;
+  --foreground: #ffffff;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #090909;
+  color: #ffffff;
+  overflow-x: clip;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background-color: #090909;
+  color: #ffffff;
+  font-family: var(--font-sans);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: #ff6b24;
+  color: #090909;
+}
+
+/* Offset anchor targets beneath fixed navigation bar */
+section[id] {
+  scroll-margin-top: 5.5rem;
+}
+
+.font-display {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+}
