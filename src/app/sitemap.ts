@@ -3,12 +3,11 @@ import { siteConfig } from "@/config/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = siteConfig.seo.siteUrl;
-  const now = new Date();
 
   return [
     {
       url: baseUrl,
-      lastModified: now,
+      lastModified: new Date("2026-12-01T00:00:00.000Z"),
       changeFrequency: "weekly",
       priority: 1,
     },

@@ -28,14 +28,14 @@ export const trainers: TrainerProfile[] = [
     isDemoProfile: true,
   },
   {
-    id: "ananya-nair",
-    name: "Ananya Nair",
+    id: "maya-dsouza",
+    name: "Maya D'Souza",
     specialty: "Functional Conditioning & Fat-Loss Coaching",
     focusTag: "CONDITIONING COACH · DEMO PROFILE",
     bio: "Fictional demo profile representing a conditioning specialist who builds energetic turf sessions, kettlebell circuits, and sustainable routines for busy working schedules.",
     coachingStyle: "High-clarity pacing, posture-aware circuits, supportive accountability.",
     image: "/images/trainer-2.jpg",
-    imageAlt: "Fictional demo portrait of conditioning coach Ananya Nair in the studio",
+    imageAlt: "Fictional demo portrait of conditioning coach Maya D'Souza in the studio",
     isDemoProfile: true,
   },
   {
